@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>DroneLab Beta 4</title>
+<title>DroneLab Beta 5</title>
 <meta name="claude:search" content="A practice instrument for singers and guitarists. The Scale Explorer lets you hold any scale degree or piano key alone, against the root, or latched into chords, with its interval name and frequency. Around it: tanpura and instrument drones, a sound studio with voice mixer and overtone faders, a quiz, a metronome with taals and a strumming player. Similar to a digital tanpura or shruti box with a scale trainer.">
 <meta name="theme-color" content="#0e0e0f">
 <link rel="manifest" href="manifest.webmanifest">
@@ -52,7 +52,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 9
 .brand{font-weight:700;font-size:20px;line-height:1.1}
 .keyread{font-size:13px;color:var(--mute)}
 .brand small{font-size:13px;font-weight:600;color:var(--mute)}.hd .sp{flex:1}#mixBtn,#setBtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;flex:none}#mixBtn svg,#setBtn svg{width:20px;height:20px}
-@media(max-width:520px){.wide{display:none}#playBtn{width:52px;height:52px;flex:none}}@media(min-width:1000px){.hd{max-width:none}}
+@media(max-width:520px){.wide{display:none}#playBtn{width:52px;height:52px;flex:none}}@media(min-width:1000px) and (min-aspect-ratio:1/1){.hd{max-width:none}}
 @media(max-width:420px){.hd{gap:6px}header #metroMini{padding:0 9px;gap:6px}}
 #playBtn{width:56px;height:56px;border-radius:50%;border:0;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;}
 #playBtn svg{width:22px;height:22px}
@@ -62,7 +62,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 9
 <header>
   <div class="hd">
     <div>
-      <div class="brand">DroneLab <small class="wide">Beta 4</small></div>
+      <div class="brand">DroneLab <small class="wide">Beta 5</small></div>
       <div class="keyread" id="keyRead">Sa = C3 · 130.8 Hz</div><span id="land" class="small"></span>
     </div>
     <div class="sp"></div>
@@ -76,7 +76,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 9
 main{max-width:1240px;margin:0 auto;align-content:start;padding:14px max(16px,env(safe-area-inset-right)) calc(96px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));display:grid;gap:14px}
 .view{display:none;gap:14px}
 .view.on{display:grid}
-@media(min-width:1000px){main{max-width:none;padding-left:228px;padding-right:28px;padding-bottom:40px}.view,.hero{max-width:1180px;width:100%}
+@media(min-width:1000px) and (min-aspect-ratio:1/1){main{max-width:none;padding-left:228px;padding-right:28px;padding-bottom:40px}.view,.hero{max-width:2300px;width:100%;margin-inline:auto}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}.two>div{display:grid;gap:14px}}
 .two,.two>div{display:grid;gap:14px}
 .hero{position:relative;border-radius:22px;overflow:hidden;background:var(--hero);color:var(--hink);height:clamp(240px,40vh,380px)}
@@ -150,7 +150,7 @@ dialog::backdrop{background:rgb(0 0 0/.5)}
 #hero.short{height:112px}#hero.short .vizseg{left:auto;right:8px;top:auto;bottom:8px;transform:none}#hero.short .heroinfo>div:last-child{display:none}#hero.short b{font-size:32px;margin:2px 0}#hero.short #heroLoad{top:12px;text-align:right;right:16px}
 .pc{display:none}@media(hover:hover) and (min-width:700px){.pc{display:block}}
 @media(min-width:700px){.xctl{grid-template-columns:.7fr .9fr 1.6fr 1.2fr}#pads{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr)) minmax(0,.62fr)}.keys{height:180px}#hero.short{height:150px}}
-@media(min-width:1000px),(min-width:600px) and (max-height:520px){#pads{grid-template-columns:repeat(6,minmax(0,1fr)) minmax(0,.8fr);grid-template-rows:repeat(2,minmax(0,1fr))}#pads .pad:last-child{grid-column:7;grid-row:1/3;flex-direction:column;gap:0;align-items:center;flex-wrap:nowrap}#pads.tight .pad:last-child .ct{display:none}}
+@media(min-width:1000px) and (min-aspect-ratio:1/1),(min-width:600px) and (max-height:520px){#pads{grid-template-columns:repeat(6,minmax(0,1fr)) minmax(0,.8fr);grid-template-rows:repeat(2,minmax(0,1fr))}#pads .pad:last-child{grid-column:7;grid-row:1/3;flex-direction:column;gap:0;align-items:center;flex-wrap:nowrap}#pads.tight .pad:last-child .ct{display:none}}
 @media(max-width:699px){#hero.short{height:60px}#hero.short canvas{opacity:.35}#hero.short .heroinfo{top:6px}#hero.short .heroinfo>div:first-child{display:grid;grid-template-columns:auto auto;column-gap:10px;align-items:center}#hero.short b{grid-row:1/3;font-size:28px;margin:0}#hero.short #heroTop,#hero.short #heroSub{font-size:12.5px;line-height:1.3;white-space:nowrap}#hero.short #heroTop{grid-area:1/2}#hero.short #heroSub{grid-area:2/2}#hero.short .pkseg{bottom:8px;right:8px}#hero.short .pkseg button{padding:0 9px;font-size:14px}}
 @media(max-width:699px) and (max-height:760px){main{gap:8px;padding-top:8px}#vEar .card{padding:10px 12px}.xctl{grid-template-columns:.62fr .62fr 1.1fr 1.1fr;gap:6px;margin-top:8px}.xctl select{padding:0 4px;font-size:16px}.pads{margin-top:8px}#pads{gap:6px}#quizBox{margin-top:8px;padding:8px 10px}#quizBox .score{display:none}}
 @media(max-width:699px){#quizBox .qmsg{font-size:17px;line-height:1.25;flex:1 1 130px}}
@@ -166,7 +166,7 @@ main{padding-top:8px}#hero.short{display:none}
 #vEar .pkseg.side{display:flex;grid-column:1}.pkseg.side button{flex:1}#vEar.quizzing .pkseg.side{display:none}
 #vEar #pads,#vEar #kbBox{grid-column:2;grid-row:1/6;margin:0}#vEar #quizBox{grid-column:1;grid-row:2;margin:0;padding:8px}#quizBox .qmsg{font-size:15px;flex-basis:100%}#quizBox .btn{padding:0 10px}
 .pk-keys #pads,.pk-pads #kbBox{display:none}#kbBox>.row{margin-top:0!important}.pc{display:none!important}}
-@media(min-width:1000px){.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.voice:nth-child(2){border-top:0}}
+@media(min-width:1000px) and (min-aspect-ratio:1/1){.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.voice:nth-child(2){border-top:0}}
 .kbwrap{margin-top:10px;padding-bottom:6px}
 .keys{display:flex;position:relative;height:150px;user-select:none;-webkit-user-select:none;touch-action:none}
 .wk,.bk{border:1px solid #8c8c90;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:13px;font-weight:600;line-height:1.15;padding:0 0 6px}
@@ -212,17 +212,16 @@ main{padding-top:8px}#hero.short{display:none}
     <div id="kbBox">
       <div class="row" style="justify-content:space-between;margin-top:12px"><h3 style="margin:0">Keyboard</h3><div class="row"><button class="btn" id="kbDn" aria-label="Keyboard one octave down">−</button><b id="kbLbl"></b><button class="btn" id="kbUp" aria-label="Keyboard one octave up">+</button></div></div>
       <div class="kbwrap"><div class="keys" id="keys"></div></div>
-      <p class="hint pc">Computer keys: A W S E D F T G Y H U J K play the 13 degrees. Hold several for a chord.</p>
     </div>
-    <div class="row" style="justify-content:space-between;margin-top:10px">
+    <div class="row" id="hintRow" style="justify-content:space-between;margin-top:10px">
       <p class="hint" id="earHint" style="margin:0;flex:1 1 180px"></p>
       <button class="btn" id="latchClear">Clear all</button>
     </div>
     <div class="legend">
       <span><i style="background:var(--acc)"></i>Sa / Pa</span><span><i style="background:var(--sup)"></i>Consonant</span><span><i style="background:var(--mild)"></i>Mild tension</span><span><i style="background:var(--ten)"></i>Strong tension</span>
     </div>
-    <div class="row" style="margin-top:12px"><div class="seg tuneSeg" id="tuneSeg"></div><div class="seg" id="labelSeg"></div></div>
-    <div class="lbl"><span>Note volume</span><b data-o="evol"></b></div>
+    <div class="row" id="tuneRow"><div class="seg tuneSeg" id="tuneSeg"></div><div class="seg" id="labelSeg"></div></div>
+    <div class="lbl" id="evolLbl"><span>Note volume</span><b data-o="evol"></b></div>
     <input type="range" data-s="evol" id="evol" min="0" max="100" step="1" aria-label="Explorer note volume">
   </div>
 </section>
@@ -422,6 +421,36 @@ main{padding-top:8px}#hero.short{display:none}
 </section>
 </main>
 <style>
+/* ---- big screens. --k is set by fitAll(): how much larger than the phone design everything is drawn ---- */
+#tuneRow{margin-top:12px}
+@media(min-width:700px) and (min-height:521px){
+.view:not(#vEar),dialog{zoom:var(--k,1)}
+#vEar .seg button,#vEar .btn,#vEar select{font-size:calc(16px*var(--k,1));min-height:calc(42px*var(--k,1))}
+#vEar .xctl span,#vEar .hint,#vEar .legend,#vEar .lbl{font-size:calc(14px*var(--k,1))}#vEar h3,#kbLbl{font-size:calc(15px*var(--k,1))}
+#pads .big{font-size:var(--pf,30px)}#pads .sub{font-size:calc(var(--pf,30px)*.5)}#pads .ct{font-size:max(13px,calc(var(--pf,30px)*.4))}
+.wk,.bk{font-size:var(--kf,13px)}
+#hero.short{height:clamp(96px,13vh,180px)}#hero.short b{font-size:calc(32px*var(--k,1))}#hero.short #heroTop,#hero.short #heroSub{font-size:calc(14px*var(--k,1))}
+#hero:not(.short){height:max(212px,25vh)}.vizseg button{font-size:calc(13px*var(--k,1));min-height:calc(38px*var(--k,1))}
+#presetChips{flex-wrap:wrap;overflow:visible}#keyChips{flex-wrap:wrap}
+#vDrone.on,#vStudio.on{grid-template-columns:repeat(2,minmax(0,1fr))}#vDrone .card:first-child{grid-column:1/-1}
+#vStudio .card:nth-of-type(2),#vStudio .card:nth-of-type(3){grid-column:1/-1}#vStudio .card:nth-of-type(1){order:1}#vStudio .card:nth-of-type(4){order:2}#vStudio .card:nth-of-type(3){order:3}
+.bpm b{font-size:84px}#sBpm{font-size:56px!important}.bpm{min-width:180px}.beats{gap:10px;margin-top:20px}.beat{width:72px;height:80px;border-radius:18px;font-size:24px}.beat small{font-size:13px}
+.cell,.acc,.slot{width:52px}.slot{height:70px;font-size:30px}.fd input[type=range]{height:170px}
+}
+@media(min-width:1000px) and (min-aspect-ratio:1/1){
+body nav.tabs{top:var(--hh,73px)}nav.tabs button{zoom:min(var(--k,1),1.25)}header .hd{zoom:min(var(--k,1),1.4)}
+#vEar .card{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px}#vEar .card>*{grid-column:1/-1}
+#vEar #expSeg{grid-area:1/1}#vEar #tuneRow{grid-area:1/2;margin:0;flex-wrap:nowrap}#vEar #hintRow{grid-area:6/1}#vEar .legend{grid-area:7/1;margin-top:6px}#vEar #evolLbl{grid-area:6/2}#vEar #evol{grid-area:7/2;width:100%}
+#vEar .xctl{grid-row:2}#vEar .xctl span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#vEar #quizBox{grid-row:3}#vEar #pads{grid-row:4}#vEar #kbBox{grid-row:5}
+.rack{grid-auto-columns:minmax(42px,1fr);gap:4px}#vStudio .card:nth-of-type(1),#vStudio .card:nth-of-type(4){order:0}
+#vStrum.on{grid-template-columns:minmax(0,1fr) minmax(0,1.75fr);align-items:start}#vStrum .bars,#vStrum .chips{flex-wrap:wrap}#qualSeg{display:flex;flex-wrap:wrap}#qualSeg button{flex:1 1 auto}
+#vStudio.on{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}#vStudio .card:nth-of-type(2),#vStudio .card:nth-of-type(3){grid-column:auto}#vStudio .card:nth-of-type(4){order:1}#vStudio .card:nth-of-type(3){order:2}#vStudio .grid2{grid-template-columns:1fr}
+}
+/* very wide: mode, key, scale, sound and tuning share one row */
+@media(min-width:1700px) and (min-aspect-ratio:1/1){#vEar .card{grid-template-columns:auto minmax(0,1fr) auto}#vEar .xctl{grid-area:1/2;margin:0;align-items:center}#vEar #tuneRow{grid-area:1/3}#vEar #hintRow,#vEar .legend{grid-column:1/3}#vEar #evolLbl,#vEar #evol{grid-column:3}#vEar #expSeg button{padding:0 calc(11px*var(--k,1))}}
+</style>
+
+<style>
 .skins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.skins button{display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 10px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);font-weight:600;font-size:15px;text-align:left;line-height:1.2}
 .skins i{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);flex:none}.skins button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
 </style>
@@ -441,7 +470,7 @@ main{padding-top:8px}#hero.short{display:none}
       <summary>Sound credits</summary>
       <p class="hint">Recorded instruments come from the <a href="https://github.com/nbrosowsky/tonejs-instruments">tonejs-instruments</a> collection by N. Brosowsky (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), looped and retuned for this app. Original recordings: harmonium by donyaquick and cello by flcellogrl (Freesound), guitar by the University of Iowa, and violin, double bass, flute, horn, organ, piano and harp by Versilian Studios. Strings cloud, Bamboo mist and Cathedral halo are stretched from those recordings. Tanpura, voices, bowls, pads and nature sounds are generated.</p>
     </details>
-  <p class="hint">DroneLab Beta 4<span id="offMsg" role="status"></span></p>
+  <p class="hint">DroneLab Beta 5<span id="offMsg" role="status"></span></p>
 </dialog>
 <dialog id="mixer" aria-label="Mixer">
   <div class="row" style="justify-content:space-between"><b style="font-size:20px">Mixer</b><button class="btn" id="mixClose">Done</button></div>
@@ -461,7 +490,7 @@ nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-tem
 nav.tabs button{border:0;background:none;min-height:54px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;font-weight:600;color:var(--mute)}
 nav.tabs button svg{width:22px;height:22px}
 nav.tabs button.on{color:var(--acct)}
-@media(min-width:1000px){nav.tabs{top:73px;right:auto;width:200px;display:flex;flex-direction:column;gap:4px;padding:16px 12px;border-top:0;border-right:1px solid var(--line);background:var(--bg)}
+@media(min-width:1000px) and (min-aspect-ratio:1/1){nav.tabs{top:73px;right:auto;width:200px;display:flex;flex-direction:column;gap:4px;padding:16px 12px;border-top:0;border-right:1px solid var(--line);background:var(--bg)}
 nav.tabs button{flex-direction:row;justify-content:flex-start;gap:12px;min-height:46px;padding:0 14px;font-size:16px}nav.tabs button.on{background:var(--acc);color:var(--acc-ink)}}
 </style>
 <nav class="tabs" aria-label="Sections">
@@ -511,6 +540,8 @@ const DEF={key:0,oct:3,cents:0,a4:440,first:'Pa',src:'both',cycle:4.5,bright:60,
   st:{meter:'4/4',sub:2,pat:'D-DU-UDU'.split(''),acc:[1,0,0,0,0,0,0,0],chords:[{r:7,q:''},{r:2,q:''},{r:4,q:'m'},{r:0,q:''}],sel:0,swing:0,roll:30,click:true,gvol:80,preset:'pop'}};
 const STORE='dronelab_beta1',PSTORE='dronelab_beta1_presets';
 let S,curTab='vEar';
+/* wide layout with the sidebar: big landscape screens only. Upright iPads keep the bottom tabs. */
+const SIDE=matchMedia('(min-width:1000px) and (min-aspect-ratio:1/1)'),isSide=()=>SIDE.matches;
 const clone=o=>JSON.parse(JSON.stringify(o));
 function load(){try{return JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){return {}}}
 function save(){try{localStorage.setItem(STORE,JSON.stringify(S))}catch(e){}}
@@ -1127,7 +1158,7 @@ function drawEar(){
   const pk=q||S.pk!=='keys'?'pads':'keys';$('vEar').classList.toggle('pk-pads',pk==='pads');$('vEar').classList.toggle('pk-keys',pk==='keys');
   for(const id of ['pkSeg','pkSeg2'])seg(id,[['pads','Pads'],['keys','Keyboard']],pk,v=>{S.pk=v;drawEar();save()});
 $('kbBox').hidden=q;$('latchClear').hidden=S.exp!=='latch';
-  $('earHint').textContent={solo:'Hold a pad or key. It sounds alone and stops when you let go. Slide to move between notes.',root:'Hold a pad or key. Sa sounds under it, so you hear the tension.',latch:'Tap to keep a note sounding. Tap it again to stop it.',quiz:'Start the drone for a steady reference. With it off, each question plays Sa first.'}[S.exp];
+  $('earHint').textContent={solo:'Hold a pad or key. It sounds alone and stops when you let go. Slide to move between notes.',root:'Hold a pad or key. Sa sounds under it, so you hear the tension.',latch:'Tap to keep a note sounding. Tap it again to stop it.',quiz:'Start the drone for a steady reference. With it off, each question plays Sa first.'}[S.exp]+(matchMedia('(hover:hover) and (min-width:700px)').matches?' Computer keys A W S E D F T G Y H U J K work too.':'');
   drawPads();drawScore();fitPads();
 }
 
@@ -1238,7 +1269,7 @@ function bind(){
   $('metroMini').onclick=toggleMetro;
   document.querySelector('nav.tabs').onclick=e=>{const b=e.target.closest('button');if(b)showTab(b.dataset.v)};
   let sx=0,sy=0,sOk=false;const mainEl=$('main');
-  mainEl.addEventListener('touchstart',e=>{sOk=e.touches.length===1&&!e.target.closest('.keys,.rack')&&innerWidth<1000&&!e.target.closest('input,select,.chips,.bars,.seg,.kbwrap,.pads,.groups,.beats');sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  mainEl.addEventListener('touchstart',e=>{sOk=e.touches.length===1&&!e.target.closest('.keys,.rack')&&!isSide()&&!e.target.closest('input,select,.chips,.bars,.seg,.kbwrap,.pads,.groups,.beats');sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
   mainEl.addEventListener('touchend',e=>{if(!sOk)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>70&&Math.abs(dy)<45){const i=TABS.indexOf(curTab)+(dx<0?1:-1);if(TABS[i])showTab(TABS[i])}},{passive:true});
   document.addEventListener('input',e=>{const el=e.target,p=el.dataset.s;
     if(p){put(p,p==='xf'&&Math.abs(el.value-50)<4?50:+el.value);drawSliders();if(ctx&&FX[p])FX[p]();save()}
@@ -1369,16 +1400,28 @@ function drawLook(){
   document.querySelectorAll('#skins [data-skin]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.skin===S.look.t));
   readInk();
 }
-/* give the pads (or the keyboard) all the height the screen has left, within a comfortable range */
+/* scale for big screens, then share the height between pads and keyboard so Explorer fills the screen */
 function fitPads(){
+  const side=isSide(),low=innerHeight<=520&&innerWidth>=600&&!side,phone=innerWidth<700&&!low,both=!phone&&!low,clamp=(a,v,b)=>Math.max(a,Math.min(b,v)),R=document.documentElement;
+  R.style.setProperty('--k',both?clamp(1,side?Math.min((innerWidth-256)/900,innerHeight/760):Math.min(innerWidth/700,innerHeight/900),1.7).toFixed(3):1);
+  R.style.setProperty('--hh',document.querySelector('header').offsetHeight+'px');
   if(curTab!=='vEar')return;
-  const P=$('pads'),K=$('keys'),nav=document.querySelector('nav.tabs'),side=innerWidth>=1000,low=innerHeight<=520&&innerWidth>=600&&!side,phone=innerWidth<700&&!low;
-  const end=innerHeight-(side?0:nav.offsetHeight)-(low?18:14),top=e=>e.getBoundingClientRect().top+scrollY,both=!phone&&!low;
-  const rows=side||low?2:phone?4.72:3.62,min=low?68:side?92:phone?58:76,max=low?170:side?150:132;
+  const P=$('pads'),K=$('keys'),B=$('kbBox'),nav=document.querySelector('nav.tabs');
+  const end=innerHeight-(side?0:nav.offsetHeight)-(low?18:14),box=e=>e.getBoundingClientRect(),top=e=>box(e).top+scrollY;
+  const rows=side||low?2:phone?4.72:3.62,min=low?68:side?88:phone?58:76,max=low?170:side?300:phone?132:200,gap=side||low?8:phone?32:24;
   [...$('xOct').options].forEach((o,i)=>{o.textContent=phone&&innerHeight<=760?i+1:(i+1)+' · '+['Sub','Deep','Warm','Mid','High'][i]});
-  K.style.height='';
-  if(P.offsetParent){const room=end-top(P)-(both&&K.offsetParent?$('kbBox').offsetHeight+(side?40:20):0),gap=side||low?8:phone?32:24;P.style.height='';P.classList.remove('tight');P.style.height=Math.round(Math.max(min,Math.min(max,(room-gap)/rows))*rows+gap)+'px';const q=P.firstElementChild.getBoundingClientRect();P.classList.toggle('tight',q.height<70||q.width<66)}
-  if(!both&&K.offsetParent)K.style.height=Math.max(130,Math.min(340,end-top(K)))+'px';
+  K.style.height='';P.style.height='';P.classList.remove('tight');
+  const size=r=>{P.style.height=Math.round(clamp(min,(r-gap)/rows,max)*rows+gap)+'px'};
+  if(P.offsetParent&&both&&K.offsetParent){
+    // everything under the keyboard is included only when there is room to spare
+    const under=box(B.closest('.card')).bottom-box(B).bottom,head=B.offsetHeight-K.offsetHeight;
+    let room=end-top(P)-head-10;if(room-under>(side?370:560))room-=under;
+    const kh=clamp(130,room*(side?.4:.27),side?380:320);size(room-kh);
+    K.style.height=Math.round(clamp(130,room-P.offsetHeight,side?420:340))+'px';
+  }else if(P.offsetParent)size(end-top(P));
+  if(!both&&K.offsetParent)K.style.height=clamp(130,end-top(K),340)+'px';
+  if(P.offsetParent){const q=P.firstElementChild,w=q.offsetWidth,t=q.offsetHeight;P.classList.toggle('tight',t<70||w<66);P.style.setProperty('--pf',Math.round(clamp(26,Math.min(t*.3,w*.3),68))+'px')}
+  if(K.offsetParent)K.style.setProperty('--kf',Math.round(clamp(13,K.offsetWidth/15*.2,24))+'px');
 }
 addEventListener('resize',fitPads);document.fonts?.ready.then(fitPads);
 function heroMode(){$('hero').classList.toggle('short',curTab!=='vDrone');$('hero').hidden=curTab==='vMetro'||curTab==='vStrum';showNow();fitPads()}
